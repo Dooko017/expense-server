@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Бууз",
+    "amount": 9000,
+    "category": "food"
+  },
+  {
+    "id": 2,
+    "title": "Автобус",
+    "amount": 1000,
+    "category": "transport"
+  },
+  {
+    "id": 3,
+    "title": "Кино",
+    "amount": 15000,
+    "category": "fun"
+  },
+  {
+    "id": 4,
+    "title": "Дэвтэр, үзэг",
+    "amount": 6500,
+    "category": "school"
+  },
+  {
+    "id": 5,
+    "title": "Кофе",
+    "amount": 7500,
+    "category": "food"
+  }
+]
